@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T06:56:31+09:00",
+  "updated": "2026-12-09T07:25:00+09:00",
   "updatedBy": "daily-task",
-  "season": "off",
+  "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
   "regions": {
     "hakuba": {
@@ -31,15 +31,15 @@
       "recentAvalanches": []
     },
     "niseko": {
-      "status": "off-season",
-      "issued": "2026-04-01T06:00:00+09:00",
-      "url": "https://niseko.nadare.info/",
+      "status": "current",
+      "issued": "2026-12-08T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11068?locale=en",
       "ratings": {
-        "alp": 0,
-        "tl": 0,
-        "btl": 0
+        "alp": 3,
+        "tl": 2,
+        "btl": 1
       },
-      "summary": "Off season. The Niseko Avalanche Institute posts daily from December, including which backcountry gates are open.",
+      "summary": "JAN's SW Hokkaido bulletins have started for the season: Considerable in the alpine, Moderate at treeline, Low below. The problem details and aspects couldn't be read automatically this morning, so open the full bulletin before heading out. Niseko Avalanche Institute has not posted gate status for this season yet.",
       "problems": [],
       "recentAvalanches": []
     },
