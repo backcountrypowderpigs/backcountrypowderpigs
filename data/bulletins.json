@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:25:00+09:00",
+  "updated": "2026-12-10T07:06:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,15 +32,75 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-08T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11068?locale=en",
+      "issued": "2026-12-10T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11134?locale=en",
       "ratings": {
-        "alp": 3,
-        "tl": 2,
+        "alp": 2,
+        "tl": 1,
         "btl": 1
       },
-      "summary": "JAN's SW Hokkaido bulletins have started for the season: Considerable in the alpine, Moderate at treeline, Low below. The problem details and aspects couldn't be read automatically this morning, so open the full bulletin before heading out. Niseko Avalanche Institute has not posted gate status for this season yet.",
-      "problems": [],
+      "summary": "Yoichi picked up roughly 15 cm overnight while Niseko and the Shiribeshi side saw barely any, so the concern differs across the region. Around Yoichi, watch for stiff or cracking surface snow and fresh slabs sitting on the old surface; further south, look out for lingering wind slabs up high. Gate status from Niseko Avalanche Institute could not be checked this morning.",
+      "problems": [
+        {
+          "type": "Wind slab",
+          "likelihood": "Possible",
+          "size": "1-1.5",
+          "zones": {
+            "alp": [
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "tl": [
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "btl": []
+          },
+          "note": "Older wind-drifted pockets on lee slopes at higher elevations, mainly east through southwest."
+        },
+        {
+          "type": "Storm slab",
+          "likelihood": "Possible",
+          "size": "1",
+          "zones": {
+            "alp": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ],
+            "tl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ],
+            "btl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ]
+          },
+          "note": "Small slabs in the overnight snow, mostly a concern where Yoichi got the most."
+        }
+      ],
       "recentAvalanches": []
     },
     "kagura": {
