@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:22:00+09:00",
+  "updated": "2026-12-12T07:07:43+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,76 +32,32 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-10T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11134?locale=en",
+      "issued": "2026-12-11T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11167?locale=en",
       "ratings": {
-        "alp": 2,
+        "alp": 1,
         "tl": 1,
         "btl": 1
       },
-      "summary": "Yoichi picked up roughly 15 cm overnight while Niseko and the Shiribeshi side saw barely any, so the concern differs across the region. Around Yoichi, watch for stiff or cracking surface snow and fresh slabs sitting on the old surface; further south, look out for lingering wind slabs up high. Gate status from Niseko Avalanche Institute could not be checked this morning.",
-      "problems": [
+      "summary": "A thin layer of wind-packed new snow sits on a shallow early-season base, so danger is low but still present at every elevation, and sparse cover makes low-elevation travel awkward. Where you find more fresh snow than forecast, treat the slopes as more dangerous. Niseko Avalanche Institute starts its daily reports on 12 December; no gate status has been posted yet.",
+      "problems": [],
+      "recentAvalanches": [
         {
-          "type": "Wind slab",
-          "likelihood": "Possible",
-          "size": "1-1.5",
-          "zones": {
-            "alp": [
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "tl": [
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "btl": []
-          },
-          "note": "Older wind-drifted pockets on lee slopes at higher elevations, mainly east through southwest."
-        },
-        {
-          "type": "Storm slab",
-          "likelihood": "Possible",
-          "size": "1",
-          "zones": {
-            "alp": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
-            "tl": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
-            "btl": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ]
-          },
-          "note": "Small slabs in the overnight snow, mostly a concern where Yoichi got the most."
+          "id": "jan-niseko-2026-12-11-1",
+          "date": "2026-12-09",
+          "lat": null,
+          "lon": null,
+          "approx": true,
+          "place": "Mt Yotei, southwest face (ran from the alpine down to about 1000 m)",
+          "size": "2",
+          "type": null,
+          "trigger": "Not sure",
+          "aspect": "SW",
+          "elevation": null,
+          "involvement": "No involvement reported (debris found the next day)",
+          "source": "JAN bulletin 11 Dec 2026"
         }
-      ],
-      "recentAvalanches": []
+      ]
     },
     "kagura": {
       "status": "off-season",
