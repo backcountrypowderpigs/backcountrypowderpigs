@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:07:43+09:00",
+  "updated": "2026-12-13T07:02:30+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,16 +32,82 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-11T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11167?locale=en",
+      "issued": "2026-12-13T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11233?locale=en",
       "ratings": {
-        "alp": 1,
-        "tl": 1,
+        "alp": 2,
+        "tl": 2,
         "btl": 1
       },
-      "summary": "A thin layer of wind-packed new snow sits on a shallow early-season base, so danger is low but still present at every elevation, and sparse cover makes low-elevation travel awkward. Where you find more fresh snow than forecast, treat the slopes as more dangerous. Niseko Avalanche Institute starts its daily reports on 12 December; no gate status has been posted yet.",
-      "problems": [],
+      "summary": "Fresh snow and west to northwest wind have built new slabs up high, so keep slope angles modest near and above treeline and give wind-loaded rolls, ridgelines and cross-loaded pockets a wide berth. The base is still thin with open creeks, so even a small slide can hurt, and there are few observations yet, so test the new snow yourself. Niseko Avalanche Institute's first report (12 Dec) says no backcountry gates are open yet because of low snow.",
+      "problems": [
+        {
+          "type": "Storm slab",
+          "likelihood": "Possible",
+          "size": "1-2",
+          "zones": {
+            "alp": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ],
+            "tl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ],
+            "btl": []
+          },
+          "note": "New snow may sit as a denser layer on lighter snow on all aspects up high."
+        },
+        {
+          "type": "Wind slab",
+          "likelihood": "Possible",
+          "size": "1-2",
+          "zones": {
+            "alp": [
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "tl": [
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "btl": []
+          },
+          "note": "West-northwest wind is loading east to southwest-facing lee slopes near ridges."
+        }
+      ],
       "recentAvalanches": [
+        {
+          "id": "jan-niseko-2026-12-13-1",
+          "date": "2026-12-11",
+          "lat": null,
+          "lon": null,
+          "approx": true,
+          "place": "Kokusai (Annupuri) backcountry, cross-loaded pocket that ran up to the ridge top",
+          "size": "1.5",
+          "type": "Wind slab",
+          "trigger": "Rider, accidental",
+          "aspect": null,
+          "elevation": null,
+          "involvement": "Skier-triggered; nobody reported caught",
+          "source": "JAN bulletin 13 Dec 2026"
+        },
         {
           "id": "jan-niseko-2026-12-11-1",
           "date": "2026-12-09",
