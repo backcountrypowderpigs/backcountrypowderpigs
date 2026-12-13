@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:02:30+09:00",
+  "updated": "2026-12-14T07:15:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,44 +32,15 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-13T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11233?locale=en",
+      "issued": "2026-12-14T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11266?locale=en",
       "ratings": {
         "alp": 2,
         "tl": 2,
         "btl": 1
       },
-      "summary": "Fresh snow and west to northwest wind have built new slabs up high, so keep slope angles modest near and above treeline and give wind-loaded rolls, ridgelines and cross-loaded pockets a wide berth. The base is still thin with open creeks, so even a small slide can hurt, and there are few observations yet, so test the new snow yourself. Niseko Avalanche Institute's first report (12 Dec) says no backcountry gates are open yet because of low snow.",
+      "summary": "Moderate danger near and above treeline, with wind slabs on east- to southwest-facing slopes and soft storm slabs on all aspects up high, so keep to moderate angles there and avoid loaded rolls and ridgeline pockets. Below treeline the danger is low, but the base is still thin with hazards under the snow. JAN's written advice wasn't readable today, and the Niseko Avalanche Institute's last report we could check (12 Dec) said no backcountry gates were open yet.",
       "problems": [
-        {
-          "type": "Storm slab",
-          "likelihood": "Possible",
-          "size": "1-2",
-          "zones": {
-            "alp": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
-            "tl": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
-            "btl": []
-          },
-          "note": "New snow may sit as a denser layer on lighter snow on all aspects up high."
-        },
         {
           "type": "Wind slab",
           "likelihood": "Possible",
@@ -89,7 +60,36 @@
             ],
             "btl": []
           },
-          "note": "West-northwest wind is loading east to southwest-facing lee slopes near ridges."
+          "note": "Lee slopes facing east round to southwest carry wind-built slabs near ridges."
+        },
+        {
+          "type": "Storm slab",
+          "likelihood": "Possible",
+          "size": "1-1.5",
+          "zones": {
+            "alp": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ],
+            "tl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ],
+            "btl": []
+          },
+          "note": "Recent snow may release as small slabs on any aspect at and above treeline."
         }
       ],
       "recentAvalanches": [
