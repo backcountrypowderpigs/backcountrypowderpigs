@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:15:00+09:00",
+  "updated": "2026-12-15T07:20:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,42 +32,21 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-14T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11266?locale=en",
+      "issued": "2026-12-15T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11300?locale=en",
       "ratings": {
         "alp": 2,
         "tl": 2,
         "btl": 1
       },
-      "summary": "Moderate danger near and above treeline, with wind slabs on east- to southwest-facing slopes and soft storm slabs on all aspects up high, so keep to moderate angles there and avoid loaded rolls and ridgeline pockets. Below treeline the danger is low, but the base is still thin with hazards under the snow. JAN's written advice wasn't readable today, and the Niseko Avalanche Institute's last report we could check (12 Dec) said no backcountry gates were open yet.",
+      "summary": "Moderate danger at and above treeline, where recent snow may still slide on steep slopes of any aspect, with a second, smaller problem flagged on east- to southwest-facing slopes, so favour lower angles up high and avoid loaded ridgeline pockets. Below treeline the danger is low, but the base is thin, so watch for bushes and rocks. JAN posted no written advice today, and the Niseko Avalanche Institute's latest report (14 Dec) said resort backcountry access stays closed with no gates open yet.",
       "problems": [
         {
-          "type": "Wind slab",
+          "type": "Storm slab",
           "likelihood": "Possible",
           "size": "1-2",
           "zones": {
             "alp": [
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "tl": [
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "btl": []
-          },
-          "note": "Lee slopes facing east round to southwest carry wind-built slabs near ridges."
-        },
-        {
-          "type": "Storm slab",
-          "likelihood": "Possible",
-          "size": "1-1.5",
-          "zones": {
-            "alp": [
               "N",
               "NE",
               "E",
@@ -89,7 +68,7 @@
             ],
             "btl": []
           },
-          "note": "Recent snow may release as small slabs on any aspect at and above treeline."
+          "note": "Fresh snow could release as slabs on any aspect at and above treeline."
         }
       ],
       "recentAvalanches": [
@@ -139,16 +118,40 @@
       "recentAvalanches": []
     },
     "daisetsu": {
-      "status": "off-season",
-      "issued": "2026-04-01T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations?area_id=7&locale=en",
+      "status": "current",
+      "issued": "2026-12-15T06:30:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11299?locale=en",
       "ratings": {
-        "alp": 0,
-        "tl": 0,
-        "btl": 0
+        "alp": 2,
+        "tl": 1,
+        "btl": 1
       },
-      "summary": "Off season. JAN's Daisetsu-Tokachi bulletins usually restart in December.",
-      "problems": [],
+      "summary": "The snowpack is mostly settling, but steep lee slopes up high can hold stiff wind slabs, and big open features could let a slide grow. It's early season with shrubs, rocks and unfilled gullies, and days are short, so finish early. Stay out of the restricted zone within 1.5 km of Tokachidake's 62-2 crater.",
+      "problems": [
+        {
+          "type": "Wind slab",
+          "likelihood": "Possible",
+          "size": "1-2",
+          "zones": {
+            "alp": [
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "tl": [
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "btl": []
+          },
+          "note": "Wind is building firm slabs on lee slopes facing northeast through southwest up high."
+        }
+      ],
       "recentAvalanches": []
     },
     "tateyama": {
