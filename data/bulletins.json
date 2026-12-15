@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:20:00+09:00",
+  "updated": "2026-12-16T07:10:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,19 +32,19 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-15T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11300?locale=en",
+      "issued": "2026-12-16T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11332?locale=en",
       "ratings": {
         "alp": 2,
         "tl": 2,
         "btl": 1
       },
-      "summary": "Moderate danger at and above treeline, where recent snow may still slide on steep slopes of any aspect, with a second, smaller problem flagged on east- to southwest-facing slopes, so favour lower angles up high and avoid loaded ridgeline pockets. Below treeline the danger is low, but the base is thin, so watch for bushes and rocks. JAN posted no written advice today, and the Niseko Avalanche Institute's latest report (14 Dec) said resort backcountry access stays closed with no gates open yet.",
+      "summary": "Calm, partly sunny weather makes for good travel, but sun and rising temperatures can stiffen the new snow into touchier slabs as the day goes on, so watch for change and steer clear of convex rolls and unsupported slopes up high. Check ridgelines and cross-loaded features for wind-deposited snow on slopes facing east to southwest. The Niseko Avalanche Institute's latest report we could reach (14 Dec) said resort backcountry gates were still closed.",
       "problems": [
         {
           "type": "Storm slab",
           "likelihood": "Possible",
-          "size": "1-2",
+          "size": "1-1.5",
           "zones": {
             "alp": [
               "N",
@@ -68,7 +68,30 @@
             ],
             "btl": []
           },
-          "note": "Fresh snow could release as slabs on any aspect at and above treeline."
+          "note": "Over 50 cm of recent snow in the north of the region can still release as slabs on steep or high terrain, more so as it warms."
+        },
+        {
+          "type": "Wind slab",
+          "likelihood": "Possible",
+          "size": "1-1.5",
+          "zones": {
+            "alp": [
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "tl": [
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "btl": []
+          },
+          "note": "Earlier northerly winds built small pockets of slab on lee and cross-loaded slopes near ridges."
         }
       ],
       "recentAvalanches": [
