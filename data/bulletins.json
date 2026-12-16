@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:10:00+09:00",
+  "updated": "2026-12-17T07:07:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,14 +32,14 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-16T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11332?locale=en",
+      "issued": "2026-12-17T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11365?locale=en",
       "ratings": {
         "alp": 2,
-        "tl": 2,
+        "tl": 1,
         "btl": 1
       },
-      "summary": "Calm, partly sunny weather makes for good travel, but sun and rising temperatures can stiffen the new snow into touchier slabs as the day goes on, so watch for change and steer clear of convex rolls and unsupported slopes up high. Check ridgelines and cross-loaded features for wind-deposited snow on slopes facing east to southwest. The Niseko Avalanche Institute's latest report we could reach (14 Dec) said resort backcountry gates were still closed.",
+      "summary": "Good touring day overall, though warming and sun will make sunny slopes heavy as the day goes on. Up high, isolated slabs may still release, so be wary of convex rolls and other trigger spots near ridges. Down low the snow is thin and hides rocks and brush; winds pick up later in the week, and the Niseko Avalanche Institute's latest report (15 Dec) did not give gate status.",
       "problems": [
         {
           "type": "Storm slab",
@@ -68,7 +68,7 @@
             ],
             "btl": []
           },
-          "note": "Over 50 cm of recent snow in the north of the region can still release as slabs on steep or high terrain, more so as it warms."
+          "note": "Warming and sun should help the recent storm snow settle, but steep unsupported slopes up high may still hold a slab."
         },
         {
           "type": "Wind slab",
@@ -91,7 +91,7 @@
             ],
             "btl": []
           },
-          "note": "Earlier northerly winds built small pockets of slab on lee and cross-loaded slopes near ridges."
+          "note": "Small wind-built slabs may sit on lee slopes just below high ridges."
         }
       ],
       "recentAvalanches": [
@@ -141,7 +141,7 @@
       "recentAvalanches": []
     },
     "daisetsu": {
-      "status": "current",
+      "status": "stale",
       "issued": "2026-12-15T06:30:00+09:00",
       "url": "https://data.nadare.jp/avalanche_informations/11299?locale=en",
       "ratings": {
