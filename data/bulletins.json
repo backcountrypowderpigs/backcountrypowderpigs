@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:02:00+09:00",
+  "updated": "2026-12-19T07:07:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,15 +32,38 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-17T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11365?locale=en",
+      "issued": "2026-12-18T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11398?locale=en",
       "ratings": {
         "alp": 2,
         "tl": 1,
         "btl": 1
       },
-      "summary": "Good touring day overall, though warming and sun will make sunny slopes heavy as the day goes on. Up high, isolated slabs may still release, so be wary of convex rolls and other trigger spots near ridges. Down low the snow is thin and hides rocks and brush; winds pick up later in the week, and the Niseko Avalanche Institute's latest report (15 Dec) did not give gate status.",
+      "summary": "About 10 cm of new snow landed on a sun crust overnight; expect heavy, sticky snow down low early, then a thin crust forming. Westerly winds strengthen to strong or gale force up high during the day, so reaching the alpine will be hard work and fresh wind slabs will build on east-facing lee slopes. The Niseko Avalanche Institute page could not be checked this run, so confirm gate status locally.",
       "problems": [
+        {
+          "type": "Wind slab",
+          "likelihood": "Possible",
+          "size": "1-2",
+          "zones": {
+            "alp": [
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "tl": [
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "btl": []
+          },
+          "note": "Strong westerlies are moving the new snow onto lee slopes, so look for fresh drifting on high east-facing terrain."
+        },
         {
           "type": "Storm slab",
           "likelihood": "Possible",
@@ -68,30 +91,7 @@
             ],
             "btl": []
           },
-          "note": "Warming and sun should help the recent storm snow settle, but steep unsupported slopes up high may still hold a slab."
-        },
-        {
-          "type": "Wind slab",
-          "likelihood": "Possible",
-          "size": "1-1.5",
-          "zones": {
-            "alp": [
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "tl": [
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "btl": []
-          },
-          "note": "Small wind-built slabs may sit on lee slopes just below high ridges."
+          "note": "Overnight snow sits on a fresh sun crust, and the bond may weaken as more load accumulates."
         }
       ],
       "recentAvalanches": [
@@ -142,14 +142,14 @@
     },
     "daisetsu": {
       "status": "stale",
-      "issued": "2026-12-15T06:30:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11299?locale=en",
+      "issued": "2026-12-17T07:30:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11366?locale=en",
       "ratings": {
-        "alp": 2,
+        "alp": 1,
         "tl": 1,
         "btl": 1
       },
-      "summary": "The snowpack is mostly settling, but steep lee slopes up high can hold stiff wind slabs, and big open features could let a slide grow. It's early season with shrubs, rocks and unfilled gullies, and days are short, so finish early. Stay out of the restricted zone within 1.5 km of Tokachidake's 62-2 crater.",
+      "summary": "The snowpack is generally stable, but keep an eye out for isolated wind slabs on lee slopes up high. Coverage is still thin with rocks, trees and gullies exposed, so even a small slide can push you into a nasty terrain trap. Stay out of the restricted zone within 1.5 km of Tokachidake's 62-2 crater.",
       "problems": [
         {
           "type": "Wind slab",
@@ -157,14 +157,12 @@
           "size": "1-2",
           "zones": {
             "alp": [
-              "NE",
               "E",
               "SE",
               "S",
               "SW"
             ],
             "tl": [
-              "NE",
               "E",
               "SE",
               "S",
@@ -172,10 +170,26 @@
             ],
             "btl": []
           },
-          "note": "Wind is building firm slabs on lee slopes facing northeast through southwest up high."
+          "note": "Localised wind slabs may sit on east to southwest-facing slopes at and above treeline."
         }
       ],
-      "recentAvalanches": []
+      "recentAvalanches": [
+        {
+          "id": "jan-daisetsu-2026-12-16-1",
+          "date": "2026-12-16",
+          "lat": null,
+          "lon": null,
+          "approx": true,
+          "place": "Mt Sandan (Sandan-yama), southeast slope",
+          "size": "1.5",
+          "type": "Wind slab",
+          "trigger": "Rider, accidental",
+          "aspect": "SE",
+          "elevation": null,
+          "involvement": "Skier-triggered, about 30 m wide and 70 m long; nobody reported caught",
+          "source": "JAN bulletin 17 Dec 2026"
+        }
+      ]
     },
     "tateyama": {
       "status": "off-season",
