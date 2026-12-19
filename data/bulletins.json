@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:07:00+09:00",
+  "updated": "2026-12-20T07:20:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,53 +32,47 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-18T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11398?locale=en",
+      "issued": "2026-12-20T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11498?locale=en",
       "ratings": {
-        "alp": 2,
-        "tl": 1,
-        "btl": 1
+        "alp": 3,
+        "tl": 3,
+        "btl": 2
       },
-      "summary": "About 10 cm of new snow landed on a sun crust overnight; expect heavy, sticky snow down low early, then a thin crust forming. Westerly winds strengthen to strong or gale force up high during the day, so reaching the alpine will be hard work and fresh wind slabs will build on east-facing lee slopes. The Niseko Avalanche Institute page could not be checked this run, so confirm gate status locally.",
+      "summary": "Danger is up to Considerable at and above treeline, with fresh wind slabs likely on northeast- to south-facing lee slopes and new storm snow that may not be bonded yet below the alpine. Keep to moderate angles, avoid wind-loaded rollovers and watch for loose sluffs on steep ground. JAN's written advice was blank this morning, and Niseko Avalanche Info's latest post (19 Dec) says off-piste is still closed: no gates open, so don't duck ropes.",
       "problems": [
         {
           "type": "Wind slab",
-          "likelihood": "Possible",
+          "likelihood": "Likely",
           "size": "1-2",
           "zones": {
             "alp": [
               "NE",
               "E",
               "SE",
-              "S",
-              "SW"
+              "S"
             ],
             "tl": [
               "NE",
               "E",
               "SE",
-              "S",
-              "SW"
+              "S"
             ],
-            "btl": []
+            "btl": [
+              "NE",
+              "E",
+              "SE",
+              "S"
+            ]
           },
-          "note": "Strong westerlies are moving the new snow onto lee slopes, so look for fresh drifting on high east-facing terrain."
+          "note": "Wind-drifted snow is building slabs on northeast- to south-facing slopes at all elevations."
         },
         {
           "type": "Storm slab",
           "likelihood": "Possible",
-          "size": "1-1.5",
+          "size": "1-2",
           "zones": {
-            "alp": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
+            "alp": [],
             "tl": [
               "N",
               "NE",
@@ -89,9 +83,47 @@
               "W",
               "NW"
             ],
-            "btl": []
+            "btl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ]
           },
-          "note": "Overnight snow sits on a fresh sun crust, and the bond may weaken as more load accumulates."
+          "note": "Recent snowfall may still be poorly bonded on all aspects at and below treeline."
+        },
+        {
+          "type": "Dry loose",
+          "likelihood": "Possible",
+          "size": "1-1.5",
+          "zones": {
+            "alp": [],
+            "tl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ],
+            "btl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ]
+          },
+          "note": "Fresh unconsolidated snow can sluff on steep slopes at and below treeline."
         }
       ],
       "recentAvalanches": [
@@ -141,36 +173,79 @@
       "recentAvalanches": []
     },
     "daisetsu": {
-      "status": "stale",
-      "issued": "2026-12-17T07:30:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11366?locale=en",
+      "status": "current",
+      "issued": "2026-12-20T06:30:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11497?locale=en",
       "ratings": {
-        "alp": 1,
-        "tl": 1,
-        "btl": 1
+        "alp": 3,
+        "tl": 3,
+        "btl": 2
       },
-      "summary": "The snowpack is generally stable, but keep an eye out for isolated wind slabs on lee slopes up high. Coverage is still thin with rocks, trees and gullies exposed, so even a small slide can push you into a nasty terrain trap. Stay out of the restricted zone within 1.5 km of Tokachidake's 62-2 crater.",
+      "summary": "Roughly 30-60 cm of warm, dense snow has fallen since the evening of 19 Dec onto a weak interface, so ease into terrain, build slope angle slowly and give wind-loaded treeline features a wide berth. Watch what sits above you and remember thin early-season cover hides rocks and shrubs that turn small slides dangerous. Short days call for early turnarounds, and the zone within 1.5 km of Tokachidake's 62-2 crater stays off-limits.",
       "problems": [
         {
-          "type": "Wind slab",
-          "likelihood": "Possible",
+          "type": "Storm slab",
+          "likelihood": "Very likely",
           "size": "1-2",
           "zones": {
             "alp": [
+              "N",
+              "NE",
               "E",
               "SE",
               "S",
-              "SW"
+              "SW",
+              "W",
+              "NW"
             ],
             "tl": [
+              "N",
+              "NE",
               "E",
               "SE",
               "S",
-              "SW"
+              "SW",
+              "W",
+              "NW"
             ],
-            "btl": []
+            "btl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ]
           },
-          "note": "Localised wind slabs may sit on east to southwest-facing slopes at and above treeline."
+          "note": "The overnight storm snow is sitting on a reactive interface across all aspects and elevations."
+        },
+        {
+          "type": "Wind slab",
+          "likelihood": "Possible",
+          "size": "1-2.5",
+          "zones": {
+            "alp": [
+              "NE",
+              "E",
+              "SE",
+              "S"
+            ],
+            "tl": [
+              "NE",
+              "E",
+              "SE",
+              "S"
+            ],
+            "btl": [
+              "NE",
+              "E",
+              "SE",
+              "S"
+            ]
+          },
+          "note": "Strong winds have deposited snow unevenly, loading northeast- to south-facing slopes."
         }
       ],
       "recentAvalanches": [
