@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:20:00+09:00",
+  "updated": "2026-12-22T07:10:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,41 +32,15 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-20T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11498?locale=en",
+      "issued": "2026-12-21T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11530?locale=en",
       "ratings": {
-        "alp": 3,
-        "tl": 3,
+        "alp": 2,
+        "tl": 2,
         "btl": 2
       },
-      "summary": "Danger is up to Considerable at and above treeline, with fresh wind slabs likely on northeast- to south-facing lee slopes and new storm snow that may not be bonded yet below the alpine. Keep to moderate angles, avoid wind-loaded rollovers and watch for loose sluffs on steep ground. JAN's written advice was blank this morning, and Niseko Avalanche Info's latest post (19 Dec) says off-piste is still closed: no gates open, so don't duck ropes.",
+      "summary": "Skiers set off several slides around Niseko on 20 Dec, including one that injured two people at Moiwa, so be conservative until the new snow settles. The main worry is up to 40 cm of loose new snow sitting on a crust about half a metre down on sunny steep slopes; if in doubt, pick gentle slopes with a clean, gentle runout. Niseko Avalanche Info (20 Dec) says leaving the resorts for the backcountry isn't possible yet because of the thin snowpack, so no gates are open.",
       "problems": [
-        {
-          "type": "Wind slab",
-          "likelihood": "Likely",
-          "size": "1-2",
-          "zones": {
-            "alp": [
-              "NE",
-              "E",
-              "SE",
-              "S"
-            ],
-            "tl": [
-              "NE",
-              "E",
-              "SE",
-              "S"
-            ],
-            "btl": [
-              "NE",
-              "E",
-              "SE",
-              "S"
-            ]
-          },
-          "note": "Wind-drifted snow is building slabs on northeast- to south-facing slopes at all elevations."
-        },
         {
           "type": "Storm slab",
           "likelihood": "Possible",
@@ -94,39 +68,78 @@
               "NW"
             ]
           },
-          "note": "Recent snowfall may still be poorly bonded on all aspects at and below treeline."
+          "note": "New snow over a buried crust can be triggered by riders at and below treeline, especially on steep sunny slopes."
         },
         {
-          "type": "Dry loose",
+          "type": "Wind slab",
           "likelihood": "Possible",
-          "size": "1-1.5",
+          "size": "1-2",
           "zones": {
-            "alp": [],
-            "tl": [
-              "N",
+            "alp": [
               "NE",
               "E",
               "SE",
               "S",
-              "SW",
-              "W",
-              "NW"
+              "SW"
             ],
-            "btl": [
-              "N",
+            "tl": [
               "NE",
               "E",
               "SE",
               "S",
-              "SW",
-              "W",
-              "NW"
-            ]
+              "SW"
+            ],
+            "btl": []
           },
-          "note": "Fresh unconsolidated snow can sluff on steep slopes at and below treeline."
+          "note": "Winds have eased, but older drifts may linger on lee slopes near ridges and convex rolls."
         }
       ],
       "recentAvalanches": [
+        {
+          "id": "jan-niseko-2026-12-21-1",
+          "date": "2026-12-20",
+          "lat": null,
+          "lon": null,
+          "approx": true,
+          "place": "Moiwa backcountry",
+          "size": "2.5",
+          "type": "Storm slab",
+          "trigger": "Rider, accidental",
+          "aspect": "SE",
+          "elevation": 900,
+          "involvement": "2 skiers caught, moderate injuries, evacuated by helicopter",
+          "source": "JAN bulletin 21 Dec 2026"
+        },
+        {
+          "id": "jan-niseko-2026-12-21-2",
+          "date": "2026-12-20",
+          "lat": 42.77246,
+          "lon": 140.91055,
+          "approx": true,
+          "place": "Shiribetsu-dake, south to southeast slopes",
+          "size": "1.5",
+          "type": "Storm slab",
+          "trigger": "Rider, accidental",
+          "aspect": "SE",
+          "elevation": 850,
+          "involvement": "Not stated in the bulletin",
+          "source": "JAN bulletin 21 Dec 2026"
+        },
+        {
+          "id": "jan-niseko-2026-12-21-3",
+          "date": "2026-12-20",
+          "lat": 42.77246,
+          "lon": 140.91055,
+          "approx": true,
+          "place": "Shiribetsu-dake, south to southeast slopes (second slide)",
+          "size": "1.5",
+          "type": "Storm slab",
+          "trigger": "Rider, accidental",
+          "aspect": "SE",
+          "elevation": 850,
+          "involvement": "Not stated in the bulletin",
+          "source": "JAN bulletin 21 Dec 2026"
+        },
         {
           "id": "jan-niseko-2026-12-13-1",
           "date": "2026-12-11",
@@ -173,7 +186,7 @@
       "recentAvalanches": []
     },
     "daisetsu": {
-      "status": "current",
+      "status": "stale",
       "issued": "2026-12-20T06:30:00+09:00",
       "url": "https://data.nadare.jp/avalanche_informations/11497?locale=en",
       "ratings": {
