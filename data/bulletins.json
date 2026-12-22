@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:10:00+09:00",
+  "updated": "2026-12-23T07:20:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -32,15 +32,40 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-21T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11530?locale=en",
+      "issued": "2026-12-23T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11596?locale=en",
       "ratings": {
         "alp": 2,
         "tl": 2,
-        "btl": 2
+        "btl": 1
       },
-      "summary": "Skiers set off several slides around Niseko on 20 Dec, including one that injured two people at Moiwa, so be conservative until the new snow settles. The main worry is up to 40 cm of loose new snow sitting on a crust about half a metre down on sunny steep slopes; if in doubt, pick gentle slopes with a clean, gentle runout. Niseko Avalanche Info (20 Dec) says leaving the resorts for the backcountry isn't possible yet because of the thin snowpack, so no gates are open.",
+      "summary": "Skies have cleared, but riders have been setting off slides on a buried crust 30-50 cm down, and a deeper layer could make them larger, so stick to gentler slopes until things settle. Check the top of the snowpack before committing and steer clear of ridgelines, rolls and cross-loaded spots with firm drifted snow. Niseko Avalanche Info (21 Dec) says Gate 10 beside Moiwa stays closed this season and gives no current status for the other gates.",
       "problems": [
+        {
+          "type": "Wind slab",
+          "likelihood": "Possible",
+          "size": "1-2",
+          "zones": {
+            "alp": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "NW"
+            ],
+            "tl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "NW"
+            ],
+            "btl": []
+          },
+          "note": "Fresh drifts from recent westerlies sit on lee slopes up high, and shifting winds may build new ones today."
+        },
         {
           "type": "Storm slab",
           "likelihood": "Possible",
@@ -68,33 +93,25 @@
               "NW"
             ]
           },
-          "note": "New snow over a buried crust can be triggered by riders at and below treeline, especially on steep sunny slopes."
-        },
-        {
-          "type": "Wind slab",
-          "likelihood": "Possible",
-          "size": "1-2",
-          "zones": {
-            "alp": [
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "tl": [
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "btl": []
-          },
-          "note": "Winds have eased, but older drifts may linger on lee slopes near ridges and convex rolls."
+          "note": "Denser new snow over lighter snow and a crust can still release under a rider at and below treeline."
         }
       ],
       "recentAvalanches": [
+        {
+          "id": "jan-niseko-2026-12-23-1",
+          "date": "2026-12-22",
+          "lat": 42.77246,
+          "lon": 140.91055,
+          "approx": true,
+          "place": "Shiribetsu-dake, steep north and east slopes near treeline",
+          "size": "1",
+          "type": "Dry loose",
+          "trigger": "Rider, accidental",
+          "aspect": "N, E",
+          "elevation": null,
+          "involvement": "Nobody caught (many small releases from deliberate ski cuts)",
+          "source": "JAN bulletin 23 Dec 2026"
+        },
         {
           "id": "jan-niseko-2026-12-21-1",
           "date": "2026-12-20",
@@ -186,82 +203,59 @@
       "recentAvalanches": []
     },
     "daisetsu": {
-      "status": "stale",
-      "issued": "2026-12-20T06:30:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11497?locale=en",
+      "status": "current",
+      "issued": "2026-12-22T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11564?locale=en",
       "ratings": {
-        "alp": 3,
-        "tl": 3,
+        "alp": 2,
+        "tl": 2,
         "btl": 2
       },
-      "summary": "Roughly 30-60 cm of warm, dense snow has fallen since the evening of 19 Dec onto a weak interface, so ease into terrain, build slope angle slowly and give wind-loaded treeline features a wide berth. Watch what sits above you and remember thin early-season cover hides rocks and shrubs that turn small slides dangerous. Short days call for early turnarounds, and the zone within 1.5 km of Tokachidake's 62-2 crater stays off-limits.",
+      "summary": "Drifts from the 19-20 Dec storm linger in bowls, gullies and below ridges and can feel deceptively firm, so test how well the top layers are bonded and plan an exit before dropping in. JAN has very few observations so far, so lean on your own assessment and remember open creeks and half-buried shrubs make early-season travel slow. The area within 1.5 km of Tokachidake's 62-2 crater remains closed.",
       "problems": [
-        {
-          "type": "Storm slab",
-          "likelihood": "Very likely",
-          "size": "1-2",
-          "zones": {
-            "alp": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
-            "tl": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
-            "btl": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ]
-          },
-          "note": "The overnight storm snow is sitting on a reactive interface across all aspects and elevations."
-        },
         {
           "type": "Wind slab",
           "likelihood": "Possible",
-          "size": "1-2.5",
+          "size": "1-2",
           "zones": {
             "alp": [
-              "NE",
               "E",
               "SE",
-              "S"
+              "S",
+              "SW"
             ],
             "tl": [
-              "NE",
               "E",
               "SE",
-              "S"
+              "S",
+              "SW"
             ],
             "btl": [
-              "NE",
               "E",
               "SE",
-              "S"
+              "S",
+              "SW"
             ]
           },
-          "note": "Strong winds have deposited snow unevenly, loading northeast- to south-facing slopes."
+          "note": "Storm-force northwesterlies left firm drifts on east- to southwest-facing lee terrain."
         }
       ],
       "recentAvalanches": [
+        {
+          "id": "jan-daisetsu-2026-12-22-1",
+          "date": "2026-12-20",
+          "lat": 43.66354,
+          "lon": 142.85413,
+          "approx": true,
+          "place": "Asahidake, along a ridge",
+          "size": "2",
+          "type": "Wind slab",
+          "trigger": "Rider, accidental",
+          "aspect": null,
+          "elevation": null,
+          "involvement": "Not stated in the bulletin",
+          "source": "JAN bulletin 22 Dec 2026"
+        },
         {
           "id": "jan-daisetsu-2026-12-16-1",
           "date": "2026-12-16",
