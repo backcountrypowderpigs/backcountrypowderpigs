@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:20:00+09:00",
+  "updated": "2026-12-24T06:57:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -203,7 +203,7 @@
       "recentAvalanches": []
     },
     "daisetsu": {
-      "status": "current",
+      "status": "stale",
       "issued": "2026-12-22T07:00:00+09:00",
       "url": "https://data.nadare.jp/avalanche_informations/11564?locale=en",
       "ratings": {
