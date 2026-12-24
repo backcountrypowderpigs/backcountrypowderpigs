@@ -1,20 +1,52 @@
 {
-  "updated": "2026-12-24T06:57:00+09:00",
+  "updated": "2026-12-25T07:07:00+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
   "regions": {
     "hakuba": {
-      "status": "off-season",
-      "issued": "2026-04-06T05:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations?area_id=2&locale=en",
+      "status": "current",
+      "issued": "2026-12-25T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11663?locale=en",
       "ratings": {
-        "alp": 0,
-        "tl": 0,
+        "alp": 1,
+        "tl": 1,
         "btl": 0
       },
-      "summary": "JAN finished the 2025/26 season on 6 April. Daily bulletins usually restart in December.",
-      "problems": [],
+      "summary": "Early season with a thin snowpack: watch for small wind pockets on high north-to-east terrain and lingering instability on shady slopes from the 20 Dec storm. A front is moving through today, so keep an eye on the weather and plan to come down early. Low down, open streams and thick brush make travel slow, and the snow is too shallow to dig in for an emergency shelter.",
+      "problems": [
+        {
+          "type": "Wind slab",
+          "likelihood": "Unlikely",
+          "size": "1-1.5",
+          "zones": {
+            "alp": [
+              "N",
+              "NE",
+              "E",
+              "NW"
+            ],
+            "tl": [],
+            "btl": []
+          },
+          "note": "Strong ridge winds swinging from west to south have left drifted pockets in high terrain."
+        },
+        {
+          "type": "Storm slab",
+          "likelihood": "Unlikely",
+          "size": "1-1.5",
+          "zones": {
+            "alp": [
+              "N",
+              "NE",
+              "NW"
+            ],
+            "tl": [],
+            "btl": []
+          },
+          "note": "Snow from the 20 Dec storm is bonding slowly on shady high slopes that see little sun."
+        }
+      ],
       "recentAvalanches": []
     },
     "myoko": {
@@ -32,14 +64,14 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-23T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11596?locale=en",
+      "issued": "2026-12-25T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11662?locale=en",
       "ratings": {
         "alp": 2,
         "tl": 2,
         "btl": 1
       },
-      "summary": "Skies have cleared, but riders have been setting off slides on a buried crust 30-50 cm down, and a deeper layer could make them larger, so stick to gentler slopes until things settle. Check the top of the snowpack before committing and steer clear of ridgelines, rolls and cross-loaded spots with firm drifted snow. Niseko Avalanche Info (21 Dec) says Gate 10 beside Moiwa stays closed this season and gives no current status for the other gates.",
+      "summary": "Wind drifts up high should become less touchy through the day as winds ease, but buried crusts on sunny aspects can still produce bigger slides, so favour moderate terrain and avoid firm wind-stiffened snow near ridgelines and rolls. A strong storm is due tonight with 20-25 cm forecast; if it arrives early, danger will climb quickly, so be ready to scale back. Niseko Avalanche Info could not be read today; its 21 Dec note said Gate 10 beside Moiwa stays closed this season.",
       "problems": [
         {
           "type": "Wind slab",
@@ -47,56 +79,63 @@
           "size": "1-2",
           "zones": {
             "alp": [
-              "N",
               "NE",
               "E",
               "SE",
               "S",
-              "NW"
+              "SW"
             ],
             "tl": [
-              "N",
               "NE",
               "E",
               "SE",
               "S",
-              "NW"
+              "SW"
             ],
             "btl": []
           },
-          "note": "Fresh drifts from recent westerlies sit on lee slopes up high, and shifting winds may build new ones today."
+          "note": "Riders could still release drifted slabs on northeast-to-southwest lee slopes at and above treeline."
         },
         {
-          "type": "Storm slab",
-          "likelihood": "Possible",
-          "size": "1-2",
+          "type": "Persistent slab",
+          "likelihood": "Unlikely",
+          "size": "1-2.5",
           "zones": {
-            "alp": [],
-            "tl": [
-              "N",
-              "NE",
-              "E",
+            "alp": [
               "SE",
               "S",
-              "SW",
-              "W",
-              "NW"
+              "SW"
+            ],
+            "tl": [
+              "SE",
+              "S",
+              "SW"
             ],
             "btl": [
-              "N",
-              "NE",
-              "E",
               "SE",
               "S",
-              "SW",
-              "W",
-              "NW"
+              "SW"
             ]
           },
-          "note": "Denser new snow over lighter snow and a crust can still release under a rider at and below treeline."
+          "note": "The 18 Dec crust and a deeper melt-freeze layer on sunny slopes keep failing in tests; a step-down could make a slide much larger."
         }
       ],
       "recentAvalanches": [
+        {
+          "id": "jan-niseko-2026-12-25-1",
+          "date": "2026-12-24",
+          "lat": 42.77246,
+          "lon": 140.91055,
+          "approx": true,
+          "place": "Shiribetsu-dake, steep east to southeast slopes near treeline",
+          "size": "1",
+          "type": "Dry loose",
+          "trigger": "Rider, accidental",
+          "aspect": "E, SE",
+          "elevation": null,
+          "involvement": "Nobody caught (numerous small point releases)",
+          "source": "JAN bulletin 25 Dec 2026"
+        },
         {
           "id": "jan-niseko-2026-12-23-1",
           "date": "2026-12-22",
@@ -203,15 +242,15 @@
       "recentAvalanches": []
     },
     "daisetsu": {
-      "status": "stale",
-      "issued": "2026-12-22T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11564?locale=en",
+      "status": "current",
+      "issued": "2026-12-24T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11631?locale=en",
       "ratings": {
         "alp": 2,
         "tl": 2,
         "btl": 2
       },
-      "summary": "Drifts from the 19-20 Dec storm linger in bowls, gullies and below ridges and can feel deceptively firm, so test how well the top layers are bonded and plan an exit before dropping in. JAN has very few observations so far, so lean on your own assessment and remember open creeks and half-buried shrubs make early-season travel slow. The area within 1.5 km of Tokachidake's 62-2 crater remains closed.",
+      "summary": "Heavy snow is forecast from 25 into 26 Dec, so expect danger to rise beyond what this 24 Dec rating shows. Check isolated bowls, gully tops and lower ridges for stiff snow over soft before committing; shallow buried shrubs, open streams and unfilled gullies call for slow, careful riding. Observations are sparse this season, and access near Tokachidake's Crater 62-2 is restricted because of volcanic activity.",
       "problems": [
         {
           "type": "Wind slab",
@@ -230,14 +269,47 @@
               "S",
               "SW"
             ],
-            "btl": [
+            "btl": []
+          },
+          "note": "Leftover drifts may linger in isolated features at and above treeline on east-to-southwest slopes."
+        },
+        {
+          "type": "Storm slab",
+          "likelihood": "Unlikely",
+          "size": "1",
+          "zones": {
+            "alp": [
+              "N",
+              "NE",
               "E",
               "SE",
               "S",
-              "SW"
+              "SW",
+              "W",
+              "NW"
+            ],
+            "tl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ],
+            "btl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
             ]
           },
-          "note": "Storm-force northwesterlies left firm drifts on east- to southwest-facing lee terrain."
+          "note": "Warmer new snow over cold dry snow could become reactive if the forecast heavy snowfall arrives."
         }
       ],
       "recentAvalanches": [
