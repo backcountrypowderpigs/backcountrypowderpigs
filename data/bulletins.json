@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:05:00+09:00",
+  "updated": "2026-12-28T07:03:29+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
@@ -81,70 +81,47 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-26T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11696?locale=en",
+      "issued": "2026-12-27T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11729?locale=en",
       "ratings": {
-        "alp": 4,
-        "tl": 4,
-        "btl": 3
+        "alp": 3,
+        "tl": 3,
+        "btl": 2
       },
-      "summary": "A major storm with heavy snow and strong northwest winds makes this a day to stay out of avalanche terrain altogether; riding inside the resort is the sensible call. Fresh wind and storm slabs could also break down into the buried 18 Dec crust and produce large slides. Niseko Avalanche Info could not be read today; its 21 Dec note said Gate 10 beside Moiwa stays closed this season.",
+      "summary": "The storm is still going, with another 10 cm or so on top of 40-50 cm in two days and strong northwest wind, so rider-triggered slides remain likely. Keep off steep, convex and wind-loaded ground, including ridgelines and cross-loaded features, and skip any slope with serious consequences until things settle. Niseko Avalanche Info (27 Dec) says the off-piste gates are not set up yet, so none are open.",
       "problems": [
         {
           "type": "Wind slab",
-          "likelihood": "Very likely",
+          "likelihood": "Likely",
           "size": "1-2",
           "zones": {
             "alp": [
+              "N",
               "NE",
               "E",
               "SE",
-              "S",
-              "SW"
+              "S"
             ],
             "tl": [
+              "N",
               "NE",
               "E",
               "SE",
-              "S",
-              "SW"
+              "S"
             ],
             "btl": [
+              "N",
               "NE",
               "E",
               "SE",
-              "S",
-              "SW"
+              "S"
             ]
           },
-          "note": "Up to 45 cm more snow and strong northwest winds are building slabs a single rider could easily trigger at every elevation."
-        },
-        {
-          "type": "Persistent slab",
-          "likelihood": "Possible",
-          "size": "1-2.5",
-          "zones": {
-            "alp": [
-              "SE",
-              "S",
-              "SW"
-            ],
-            "tl": [
-              "SE",
-              "S",
-              "SW"
-            ],
-            "btl": [
-              "SE",
-              "S",
-              "SW"
-            ]
-          },
-          "note": "The new load is stressing the 18 Dec sun crust and a deeper melt-freeze layer on sunny slopes, which could turn a slide much larger."
+          "note": "Strong northwest wind is stiffening slabs on north-to-south lee and cross-loaded slopes."
         },
         {
           "type": "Storm slab",
-          "likelihood": "Likely",
+          "likelihood": "Possible",
           "size": "1-2",
           "zones": {
             "alp": [],
@@ -169,10 +146,63 @@
               "NW"
             ]
           },
-          "note": "Fast-accumulating snow is forming slabs in sheltered terrain at and below treeline."
+          "note": "The heavy new snow is still reactive on unsupported slopes in the trees and near treeline."
+        },
+        {
+          "type": "Persistent slab",
+          "likelihood": "Unlikely",
+          "size": "1-2.5",
+          "zones": {
+            "alp": [
+              "SE",
+              "S",
+              "SW"
+            ],
+            "tl": [
+              "SE",
+              "S",
+              "SW"
+            ],
+            "btl": [
+              "SE",
+              "S",
+              "SW"
+            ]
+          },
+          "note": "The 18 Dec crust now lies deep under the storm snow but could still carry a large fracture on sunny slopes."
         }
       ],
       "recentAvalanches": [
+        {
+          "id": "jan-niseko-2026-12-27-1",
+          "date": "2026-12-26",
+          "lat": null,
+          "lon": null,
+          "approx": true,
+          "place": "Mt Yotei, southwest side near treeline",
+          "size": "1",
+          "type": "Storm slab",
+          "trigger": "Rider, accidental",
+          "aspect": "SW",
+          "elevation": null,
+          "involvement": "Not stated in the bulletin (several small slides on unsupported slopes)",
+          "source": "JAN bulletin 27 Dec 2026"
+        },
+        {
+          "id": "jan-niseko-2026-12-27-2",
+          "date": "2026-12-26",
+          "lat": null,
+          "lon": null,
+          "approx": true,
+          "place": "Rusutsu, near treeline",
+          "size": "1",
+          "type": "Storm slab",
+          "trigger": "Rider, accidental",
+          "aspect": null,
+          "elevation": null,
+          "involvement": "Not stated in the bulletin (several small slides on unsupported slopes)",
+          "source": "JAN bulletin 27 Dec 2026"
+        },
         {
           "id": "jan-niseko-2026-12-26-1",
           "date": "2026-12-25",
@@ -310,76 +340,17 @@
     },
     "daisetsu": {
       "status": "current",
-      "issued": "2026-12-26T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11697?locale=en",
+      "issued": "2026-12-27T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11731?locale=en",
       "ratings": {
         "alp": 3,
         "tl": 3,
-        "btl": 3
+        "btl": 2
       },
-      "summary": "Heavy overnight snow with more on the way means rider-triggered slides are likely and natural ones possible, so steer clear of avalanche terrain. If you do go out, dig and test before committing and keep route choices cautious. No field observations came in after the storm, so the rating carries extra uncertainty, and access near Tokachidake's Crater 62-2 remains restricted for volcanic activity.",
+      "summary": "More than 50 cm has fallen since the 25th, partly over weak layers on shady treeline slopes, so riders can still easily set off slides; stay out of avalanche terrain or test the snow carefully and pick conservative lines. Leave high-consequence slopes until the new snow has bonded, and ride slowly around half-buried brush, open streams and gullies without escape routes. Access within 1.5 km of Tokachidake's Crater 62-2 stays restricted for volcanic activity.",
       "problems": [
         {
-          "type": "Storm slab",
-          "likelihood": "Likely",
-          "size": "1-2.5",
-          "zones": {
-            "alp": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
-            "tl": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ],
-            "btl": [
-              "N",
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
-            ]
-          },
-          "note": "The overnight storm snow is failing easily within itself and will get touchier if snowfall keeps up."
-        },
-        {
           "type": "Wind slab",
-          "likelihood": "Likely",
-          "size": "1-2.5",
-          "zones": {
-            "alp": [
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "tl": [
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "btl": []
-          },
-          "note": "Gusty northwest winds are loading east-to-southwest lee slopes at and above treeline."
-        },
-        {
-          "type": "Dry loose",
           "likelihood": "Likely",
           "size": "1-2",
           "zones": {
@@ -389,9 +360,31 @@
               "E",
               "SE",
               "S",
-              "SW",
-              "W",
-              "NW"
+              "SW"
+            ],
+            "tl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ],
+            "btl": []
+          },
+          "note": "Gusty westerlies have built slabs on lee slopes at and above treeline."
+        },
+        {
+          "type": "Storm slab",
+          "likelihood": "Possible",
+          "size": "1-2",
+          "zones": {
+            "alp": [
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
             ],
             "tl": [
               "N",
@@ -414,7 +407,7 @@
               "NW"
             ]
           },
-          "note": "Steep terrain can shed point-release sluffs in the heavy new snow."
+          "note": "The storm snow is still settling and sits on a weak layer on some shaded treeline slopes."
         }
       ],
       "recentAvalanches": [
