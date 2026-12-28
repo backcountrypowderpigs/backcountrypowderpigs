@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-28T07:03:29+09:00",
+  "updated": "2026-12-29T07:08:56+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
   "regions": {
     "hakuba": {
       "status": "current",
-      "issued": "2026-12-27T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11728?locale=en",
+      "issued": "2026-12-29T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11795?locale=en",
       "ratings": {
-        "alp": 3,
-        "tl": 3,
+        "alp": 0,
+        "tl": 0,
         "btl": 0
       },
-      "summary": "Roughly 50 cm of storm snow since the 25th is settling slowly in the cold, so keep terrain choices conservative and stay off steep, convex or unsupported slopes. Regroup well away from avalanche paths and allow extra time, since the thin base leaves open streams and brush that block some usual routes. Less experienced parties should stick to the resort's permitted areas.",
+      "summary": "Today's danger ratings could not be read automatically, so open the JAN bulletin before heading out; another 30-40 cm overnight has pushed the hazard up again and yesterday's safe slopes may not be today. Start on small, low-angle terrain, treat lee slopes reached from the windward side with care as fresh westerly wind slabs are touchy, and keep clear of gullies, cliffs and trees that make even a small slide serious. The base is still thin down low, with gullies and obstacles exposed.",
       "problems": [
         {
           "type": "Storm slab",
@@ -42,29 +42,45 @@
             ],
             "btl": []
           },
-          "note": "The new storm snow is gaining strength gradually but could still release on steeper slopes, so lean towards lower angles."
+          "note": "Overnight snow has built fresh storm slabs at and above treeline that could release on steeper slopes."
         },
         {
           "type": "Wind slab",
           "likelihood": "Possible",
-          "size": "1-2.5",
+          "size": "1-2",
           "zones": {
             "alp": [
+              "NE",
               "E",
-              "SE",
-              "S"
+              "SE"
             ],
             "tl": [
+              "NE",
               "E",
-              "SE",
-              "S"
+              "SE"
             ],
             "btl": []
           },
-          "note": "Drifted pockets may sit on east-to-south lee slopes; look for signs of blowing snow."
+          "note": "Westerly wind is loading northeast-to-southeast lee slopes near the ridges; watch for drifting and wind-scoured texture."
         }
       ],
-      "recentAvalanches": []
+      "recentAvalanches": [
+        {
+          "id": "jan-hakuba-2026-12-29-1",
+          "date": "2026-12-28",
+          "lat": null,
+          "lon": null,
+          "approx": true,
+          "place": "Hakuba, above treeline (location not named)",
+          "size": "2-2.5",
+          "type": null,
+          "trigger": "Natural",
+          "aspect": null,
+          "elevation": null,
+          "involvement": "Not stated in the bulletin (several natural slab avalanches)",
+          "source": "JAN bulletin 29 Dec 2026"
+        }
+      ]
     },
     "myoko": {
       "status": "off-season",
@@ -81,14 +97,14 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-27T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11729?locale=en",
+      "issued": "2026-12-28T05:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11762?locale=en",
       "ratings": {
         "alp": 3,
         "tl": 3,
         "btl": 2
       },
-      "summary": "The storm is still going, with another 10 cm or so on top of 40-50 cm in two days and strong northwest wind, so rider-triggered slides remain likely. Keep off steep, convex and wind-loaded ground, including ridgelines and cross-loaded features, and skip any slope with serious consequences until things settle. Niseko Avalanche Info (27 Dec) says the off-piste gates are not set up yet, so none are open.",
+      "summary": "Storm totals of 50-80 cm and strong northwest wind have loaded lee slopes, and it is still uncertain whether a buried mid-pack weak layer could let slides step down and grow larger than expected. Pick lower-consequence terrain, avoid terrain traps, and be cautious on wind-loaded and unsupported slopes, especially up high where few observations exist. Gate status from Niseko Avalanche Info could not be checked today; the last report seen (27 Dec) said none were open yet.",
       "problems": [
         {
           "type": "Wind slab",
@@ -339,7 +355,7 @@
       "recentAvalanches": []
     },
     "daisetsu": {
-      "status": "current",
+      "status": "stale",
       "issued": "2026-12-27T07:00:00+09:00",
       "url": "https://data.nadare.jp/avalanche_informations/11731?locale=en",
       "ratings": {
