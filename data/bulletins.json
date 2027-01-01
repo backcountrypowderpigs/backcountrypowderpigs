@@ -1,31 +1,34 @@
 {
-  "updated": "2026-12-31T07:25:00+09:00",
+  "updated": "2027-01-02T07:09:06+09:00",
   "updatedBy": "daily-task",
   "season": "on",
   "_note": "Keyed by JAN bulletin region (see regions in areas.json). Several riding areas share one region.",
   "regions": {
     "hakuba": {
       "status": "current",
-      "issued": "2026-12-31T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11861?locale=en",
+      "issued": "2027-01-02T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11926?locale=en",
       "ratings": {
-        "alp": 3,
-        "tl": 2,
-        "btl": 1
+        "alp": 0,
+        "tl": 0,
+        "btl": 0
       },
-      "summary": "The storm snow is settling, but test small, gentle slopes first and stay off convex or unsupported rolls and slopes above terrain traps. Low down the base is still thin, so new snow hides creek holes and drops, and brush blocks some old routes. More rain or snow arrives in the afternoon, so plan an early descent.",
+      "summary": "JAN calls conditions very dangerous after 70-90 cm of storm snow, and big slides from above can reach into the trees. Keep to open, controlled runs inside the resorts, ride ungroomed slopes in groups and watch each other. Danger rating not captured today: open the JAN bulletin before heading out.",
       "problems": [
         {
           "type": "Storm slab",
-          "likelihood": "Unlikely",
-          "size": "1-2",
+          "likelihood": "Possible",
+          "size": "1-2.5",
           "zones": {
             "alp": [
               "N",
               "NE",
               "E",
               "SE",
-              "S"
+              "S",
+              "SW",
+              "W",
+              "NW"
             ],
             "tl": [
               "N",
@@ -37,28 +40,44 @@
               "W",
               "NW"
             ],
-            "btl": []
+            "btl": [
+              "N",
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
+            ]
           },
-          "note": "The 28-30 Dec storm snow is bonding but could still release on steep slopes."
+          "note": "Deep new snow sits on a slowly settling older pack at all elevations."
         },
         {
           "type": "Wind slab",
-          "likelihood": "Possible",
-          "size": "1-2",
+          "likelihood": "Likely",
+          "size": "1-2.5",
           "zones": {
             "alp": [
-              "N",
               "NE",
-              "E"
+              "E",
+              "SE",
+              "S"
             ],
             "tl": [
-              "N",
               "NE",
-              "E"
+              "E",
+              "SE",
+              "S"
             ],
-            "btl": []
+            "btl": [
+              "NE",
+              "E",
+              "SE",
+              "S"
+            ]
           },
-          "note": "Wind turning southwesterly is building fresh slabs on north to east lee slopes up high."
+          "note": "Strong westerly wind is loading northeast to south lee slopes, including ground around the ridges."
         }
       ],
       "recentAvalanches": [
@@ -94,19 +113,19 @@
     },
     "niseko": {
       "status": "current",
-      "issued": "2026-12-31T06:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11863?locale=en",
+      "issued": "2027-01-02T06:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11928?locale=en",
       "ratings": {
-        "alp": 2,
-        "tl": 2,
-        "btl": 1
+        "alp": 0,
+        "tl": 0,
+        "btl": 0
       },
-      "summary": "Hazard has eased to Moderate up high: watch for wind slabs on east to southwest lee slopes near ridges, and storm snow that can still slide on steep slopes at and below treeline. Shallow snow still hides stumps, rocks and open creeks. Niseko Avalanche Info (29 Dec): Gate 12 (lower Mizuno no Sawa) is open, Gate 10 (Moiwa Anbetsu) stays closed, Gate 6 should open soon and the rest are being prepared.",
+      "summary": "Gale northwest wind and up to 50 cm of new snow in the south of the region should set off natural slides on lee slopes, and riders can easily trigger steep terrain. Stay off east-facing wind-loaded slopes at and above treeline and keep every choice conservative in the blizzard. Danger rating and gate status not captured today: check JAN and niseko.nadare.info before going out.",
       "problems": [
         {
           "type": "Wind slab",
-          "likelihood": "Possible",
-          "size": "1-2",
+          "likelihood": "Likely",
+          "size": "1-2.5",
           "zones": {
             "alp": [
               "NE",
@@ -122,14 +141,20 @@
               "S",
               "SW"
             ],
-            "btl": []
+            "btl": [
+              "NE",
+              "E",
+              "SE",
+              "S",
+              "SW"
+            ]
           },
-          "note": "Lee slopes near ridges at higher elevations may hold wind slabs."
+          "note": "Gale westerlies have built fresh slabs and growing cornices on lee slopes."
         },
         {
           "type": "Storm slab",
-          "likelihood": "Possible",
-          "size": "1-1.5",
+          "likelihood": "Likely",
+          "size": "1-2",
           "zones": {
             "alp": [],
             "tl": [
@@ -153,24 +178,39 @@
               "NW"
             ]
           },
-          "note": "Recent storm snow may still release on steep slopes at and below treeline."
+          "note": "New snow on a well-settled pack can release on steep slopes at and below treeline."
         }
       ],
       "recentAvalanches": [
         {
-          "id": "jan-niseko-2026-12-27-1",
-          "date": "2026-12-26",
-          "lat": null,
-          "lon": null,
+          "id": "jan-niseko-2027-01-02-1",
+          "date": "2027-01-01",
+          "lat": 42.77246,
+          "lon": 140.91055,
           "approx": true,
-          "place": "Mt Yotei, southwest side near treeline",
+          "place": "Shiribetsu-dake, east slopes above 700 m",
           "size": "1",
-          "type": "Storm slab",
-          "trigger": "Rider, accidental",
-          "aspect": "SW",
+          "type": "Wind slab",
+          "trigger": "Natural",
+          "aspect": "E",
           "elevation": null,
-          "involvement": "Not stated in the bulletin (several small slides on unsupported slopes)",
-          "source": "JAN bulletin 27 Dec 2026"
+          "involvement": "Not stated in the bulletin (several small slides, some natural and some set off by riders)",
+          "source": "JAN bulletin 2 Jan 2027"
+        },
+        {
+          "id": "jan-niseko-2027-01-01-1",
+          "date": "2026-12-31",
+          "lat": 42.77246,
+          "lon": 140.91055,
+          "approx": true,
+          "place": "Shiribetsu-dake, east slope",
+          "size": "1",
+          "type": "Wind slab",
+          "trigger": "Not sure",
+          "aspect": "E",
+          "elevation": 950,
+          "involvement": "Not stated in the bulletin (several small slides)",
+          "source": "JAN bulletin 1 Jan 2027"
         },
         {
           "id": "jan-niseko-2026-12-27-2",
@@ -183,6 +223,21 @@
           "type": "Storm slab",
           "trigger": "Rider, accidental",
           "aspect": null,
+          "elevation": null,
+          "involvement": "Not stated in the bulletin (several small slides on unsupported slopes)",
+          "source": "JAN bulletin 27 Dec 2026"
+        },
+        {
+          "id": "jan-niseko-2026-12-27-1",
+          "date": "2026-12-26",
+          "lat": null,
+          "lon": null,
+          "approx": true,
+          "place": "Mt Yotei, southwest side near treeline",
+          "size": "1",
+          "type": "Storm slab",
+          "trigger": "Rider, accidental",
+          "aspect": "SW",
           "elevation": null,
           "involvement": "Not stated in the bulletin (several small slides on unsupported slopes)",
           "source": "JAN bulletin 27 Dec 2026"
@@ -233,18 +288,18 @@
           "source": "JAN bulletin 23 Dec 2026"
         },
         {
-          "id": "jan-niseko-2026-12-21-1",
+          "id": "jan-niseko-2026-12-21-3",
           "date": "2026-12-20",
-          "lat": null,
-          "lon": null,
+          "lat": 42.77246,
+          "lon": 140.91055,
           "approx": true,
-          "place": "Moiwa backcountry",
-          "size": "2.5",
+          "place": "Shiribetsu-dake, south to southeast slopes (second slide)",
+          "size": "1.5",
           "type": "Storm slab",
           "trigger": "Rider, accidental",
           "aspect": "SE",
-          "elevation": 900,
-          "involvement": "2 skiers caught, moderate injuries, evacuated by helicopter",
+          "elevation": 850,
+          "involvement": "Not stated in the bulletin",
           "source": "JAN bulletin 21 Dec 2026"
         },
         {
@@ -263,18 +318,18 @@
           "source": "JAN bulletin 21 Dec 2026"
         },
         {
-          "id": "jan-niseko-2026-12-21-3",
+          "id": "jan-niseko-2026-12-21-1",
           "date": "2026-12-20",
-          "lat": 42.77246,
-          "lon": 140.91055,
+          "lat": null,
+          "lon": null,
           "approx": true,
-          "place": "Shiribetsu-dake, south to southeast slopes (second slide)",
-          "size": "1.5",
+          "place": "Moiwa backcountry",
+          "size": "2.5",
           "type": "Storm slab",
           "trigger": "Rider, accidental",
           "aspect": "SE",
-          "elevation": 850,
-          "involvement": "Not stated in the bulletin",
+          "elevation": 900,
+          "involvement": "2 skiers caught, moderate injuries, evacuated by helicopter",
           "source": "JAN bulletin 21 Dec 2026"
         },
         {
@@ -311,14 +366,14 @@
     },
     "kagura": {
       "status": "current",
-      "issued": "2026-12-31T05:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11860?locale=en",
+      "issued": "2027-01-01T05:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11893?locale=en",
       "ratings": {
         "alp": 2,
         "tl": 1,
         "btl": 1
       },
-      "summary": "Check how the new snow is bonding on small test slopes before committing to bigger terrain. Gullies, cliffs, rocks and trees make even a small slide serious, and the thin low-elevation cover means awkward riding and a risk of falling into gullies. Rain is forecast from tonight, so keep an eye on the weather.",
+      "summary": "Storm snow on very steep slopes is still poorly bonded, so test small slopes before committing. Exposed gullies, cliffs, rocks and trees make even a small slide serious, and thin low cover means a real risk of falling into gullies. Snow and strong wind are building, so keep an eye on the weather.",
       "problems": [
         {
           "type": "Storm slab",
@@ -338,89 +393,90 @@
             "tl": [],
             "btl": []
           },
-          "note": "Over 50 cm of new snow may still be poorly bonded on steep alpine slopes."
+          "note": "Storm snow on extreme alpine slopes has not bonded well."
         }
       ],
       "recentAvalanches": []
     },
     "daisetsu": {
       "status": "current",
-      "issued": "2026-12-31T07:00:00+09:00",
-      "url": "https://data.nadare.jp/avalanche_informations/11862?locale=en",
+      "issued": "2027-01-02T07:00:00+09:00",
+      "url": "https://data.nadare.jp/avalanche_informations/11927?locale=en",
       "ratings": {
-        "alp": 3,
-        "tl": 3,
-        "btl": 2
+        "alp": 0,
+        "tl": 0,
+        "btl": 0
       },
-      "summary": "Hard, sudden test results in the mid-pack keep things uncertain, so pick routes carefully and avoid unsupported convex slopes, which are easy to miss on the way down. Look out for open streams, half-buried brush and bare creek exits, and stay clear of the widening glide cracks. Short, cold days mean starting back early; the Tokachidake volcanic restriction still applies.",
+      "summary": "Natural avalanches are expected in the storm, so waiting it out is sensible; otherwise avoid avalanche terrain and anything that large slides from above could reach, even gentle ground. Whiteout and short days turn small mishaps serious, and the Tokachidake volcanic alert still applies. Danger rating not captured today: open the JAN bulletin before heading out.",
       "problems": [
         {
-          "type": "Storm slab",
-          "likelihood": "Likely",
-          "size": "1-2",
+          "type": "Wind slab",
+          "likelihood": "Certain",
+          "size": "1-3",
           "zones": {
             "alp": [
               "N",
               "NE",
               "E",
               "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
+              "S"
             ],
             "tl": [
               "N",
               "NE",
               "E",
               "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
+              "S"
             ],
             "btl": [
               "N",
               "NE",
               "E",
               "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
+              "S"
             ]
           },
-          "note": "Fresh snow on a soft, inverted upper pack can release on convex, unsupported slopes."
+          "note": "Wind at every elevation with lots of loose snow will keep building slabs."
         },
         {
-          "type": "Wind slab",
-          "likelihood": "Possible",
+          "type": "Storm slab",
+          "likelihood": "Very likely",
           "size": "1-2.5",
           "zones": {
             "alp": [
               "N",
               "NE",
               "E",
-              "SE"
+              "SE",
+              "S",
+              "SW"
             ],
             "tl": [
               "N",
               "NE",
               "E",
-              "SE"
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
             ],
             "btl": [
               "N",
               "NE",
               "E",
-              "SE"
+              "SE",
+              "S",
+              "SW",
+              "W",
+              "NW"
             ]
           },
-          "note": "Southwest to west wind has loaded north to southeast slopes, mainly in open terrain near treeline."
+          "note": "Heavy snowfall in sheltered terrain forms slabs that riders can trigger."
         },
         {
           "type": "Dry loose",
-          "likelihood": "Possible",
+          "likelihood": "Likely",
           "size": "1",
           "zones": {
             "alp": [
@@ -428,20 +484,14 @@
               "NE",
               "E",
               "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
+              "S"
             ],
             "tl": [
               "N",
               "NE",
               "E",
               "SE",
-              "S",
-              "SW",
-              "W",
-              "NW"
+              "S"
             ],
             "btl": [
               "N",
@@ -454,46 +504,23 @@
               "NW"
             ]
           },
-          "note": "Small sluffs on steep slopes matter mostly above terrain traps."
-        },
-        {
-          "type": "Glide (full depth)",
-          "likelihood": "Unlikely",
-          "size": "1.5-2.5",
-          "zones": {
-            "alp": [],
-            "tl": [
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ],
-            "btl": [
-              "NE",
-              "E",
-              "SE",
-              "S",
-              "SW"
-            ]
-          },
-          "note": "Glide cracks are opening and could release large full-depth slides."
+          "note": "Sluffs run on steep slopes."
         }
       ],
       "recentAvalanches": [
         {
-          "id": "jan-daisetsu-2026-12-31-1",
+          "id": "jan-daisetsu-2026-12-31-3",
           "date": "2026-12-30",
           "lat": null,
           "lon": null,
           "approx": true,
-          "place": "Otoe-yama, north slope (outside the app's area boxes; run date approximate)",
+          "place": "Daisetsu-Tokachi (locations not named; run date approximate)",
           "size": "1",
-          "type": "Storm slab",
-          "trigger": "Rider, accidental",
-          "aspect": "N",
-          "elevation": 560,
-          "involvement": "Not stated in the bulletin",
+          "type": "Dry loose",
+          "trigger": "Not sure",
+          "aspect": null,
+          "elevation": null,
+          "involvement": "Not stated in the bulletin (several small loose slides)",
           "source": "JAN bulletin 31 Dec 2026"
         },
         {
@@ -512,18 +539,18 @@
           "source": "JAN bulletin 31 Dec 2026"
         },
         {
-          "id": "jan-daisetsu-2026-12-31-3",
+          "id": "jan-daisetsu-2026-12-31-1",
           "date": "2026-12-30",
           "lat": null,
           "lon": null,
           "approx": true,
-          "place": "Daisetsu-Tokachi (locations not named; run date approximate)",
+          "place": "Otoe-yama, north slope (outside the app's area boxes; run date approximate)",
           "size": "1",
-          "type": "Dry loose",
-          "trigger": "Not sure",
-          "aspect": null,
-          "elevation": null,
-          "involvement": "Not stated in the bulletin (several small loose slides)",
+          "type": "Storm slab",
+          "trigger": "Rider, accidental",
+          "aspect": "N",
+          "elevation": 560,
+          "involvement": "Not stated in the bulletin",
           "source": "JAN bulletin 31 Dec 2026"
         },
         {
